@@ -1,0 +1,34 @@
+<!-- public/products.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products - Industrial Chain Catalog</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header>
+  <h1>VSD Chain</h1>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products.html">Products</a>
+    <a href="/about.html">About Us</a>
+  </nav>
+</header>
+
+<div class="main-container">
+  <h2>Product List</h2>
+  <div class="filter-bar">
+    <button data-category="" class="active">All</button>
+    <button data-category="engineering">Engineering Chain</button>
+    <button data-category="welded">Welded Chain</button>
+    <button data-category="pintle">Pintle Chain</button>
+  </div>
+  <div id="product-list" class="product-list">
+    <!-- Product cards rendered by JS -->
+  </div>
+</div>
+
+<script src="/js/products.js"></script>
+</body>
+</html>

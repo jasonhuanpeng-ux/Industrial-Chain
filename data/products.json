@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "G80 Welded Lifting Chain",
+    "category": "welded",
+    "standard": "Grade 80, NACM/ASTM",
+    "pitch_mm": 26.0,
+    "working_load_limit_t": 3.2,
+    "material": "Alloy steel",
+    "finish": "Powder coated",
+    "applications": [
+      "Overhead lifting",
+      "Rigging"
+    ],
+    "image": "/images/g80_welded_chain.jpg",
+    "description": "High-strength alloy welded chain for heavy-duty lifting applications."
+  },
+  {
+    "id": 2,
+    "name": "G100 Welded Lifting Chain",
+    "category": "welded",
+    "standard": "Grade 100, NACM/ASTM",
+    "pitch_mm": 22.0,
+    "working_load_limit_t": 4.0,
+    "material": "Alloy steel",
+    "finish": "Black oxide",
+    "applications": [
+      "Lifting",
+      "Construction",
+      "Industrial cranes"
+    ],
+    "image": "/images/g100_welded_chain.jpg",
+    "description": "Premium welded lifting chain with higher working load limit."
+  },
+  {
+    "id": 3,
+    "name": "Engineering Conveyor Chain 81X",
+    "category": "engineering",
+    "standard": "ANSI 81X",
+    "pitch_mm": 66.27,
+    "working_load_limit_t": 2.5,
+    "material": "Carbon steel",
+    "finish": "Shot blasted and oiled",
+    "applications": [
+      "Material handling",
+      "Lumber conveyor",
+      "Industrial conveyors"
+    ],
+    "image": "/images/engineering_81x_chain.jpg",
+    "description": "Standard engineering chain for conveyor and transmission applications."
+  },
+  {
+    "id": 4,
+    "name": "Engineering Conveyor Chain 81XHH",
+    "category": "engineering",
+    "standard": "ANSI 81XHH",
+    "pitch_mm": 66.27,
+    "working_load_limit_t": 4.0,
+    "material": "Heat-treated carbon steel",
+    "finish": "Oiled",
+    "applications": [
+      "Heavy-duty conveyors",
+      "Forestry",
+      "Mining"
+    ],
+    "image": "/images/engineering_81xhh_chain.jpg",
+    "description": "Heavy-duty engineering chain designed for harsh working environments."
+  },
+  {
+    "id": 5,
+    "name": "Pintle Chain 662",
+    "category": "pintle",
+    "standard": "662 Pintle",
+    "pitch_mm": 50.8,
+    "working_load_limit_t": 1.5,
+    "material": "Malleable iron",
+    "finish": "As cast",
+    "applications": [
+      "Agricultural conveyors",
+      "Manure spreaders"
+    ],
+    "image": "/images/pintle_662_chain.jpg",
+    "description": "Open-barrel pintle chain suitable for agricultural and light industrial conveyors."
+  },
+  {
+    "id": 6,
+    "name": "Pintle Chain 667X",
+    "category": "pintle",
+    "standard": "667X Pintle",
+    "pitch_mm": 50.8,
+    "working_load_limit_t": 2.2,
+    "material": "Malleable iron",
+    "finish": "As cast",
+    "applications": [
+      "Grain handling",
+      "Agricultural machinery"
+    ],
+    "image": "/images/pintle_667x_chain.jpg",
+    "description": "Higher capacity pintle chain for grain and agricultural applications."
+  }
+]
